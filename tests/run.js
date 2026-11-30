@@ -245,6 +245,35 @@ function sess(id, date, routineId, exId, weight, reps) {
     await a.close();
   }
 
+  console.log('Datos privados: unión con la nube');
+  {
+    const a = await open({ 'rutinas.weight.v1': { entries: [{ date: '2026-11-20', kg: 74 }, { date: '2026-11-22', kg: 74.5 }] } });
+    const r = await a.page.evaluate(async () => {
+      // Nube ficticia: tiene el 21 (anotado desde el chat) y el 20; este celular tiene el 22 sin subir y es más nuevo
+      let store = { v: 1, sections: { weight: { updatedAt: 1000, data: { entries: [{ date: '2026-11-20', kg: 74 }, { date: '2026-11-21', kg: 73.8 }] } } } };
+      privRead = async () => ({ data: JSON.parse(JSON.stringify(store)), sha: 'x' });
+      privWrite = async (t, obj) => { store = JSON.parse(JSON.stringify(obj)); };
+      ghToken = 'prueba'; privMeta = { weight: 5000, _seen_weight: 500 };
+      await runPrivSync();
+      const a1 = store.sections.weight.data.entries.map((e) => e.date).join(',');
+      const l1 = wlog.entries.map((e) => e.date).join(',');
+      // Borrar en el celular sin cambios en la nube: el borrado se respeta
+      wlog.entries = wlog.entries.filter((e) => e.date !== '2026-11-20'); privMeta.weight = Date.now() + 1;
+      await runPrivSync();
+      const a2 = store.sections.weight.data.entries.map((e) => e.date).join(',');
+      // La nube más nueva con un dato nuevo, y el celular con otro sin subir: se unen
+      store.sections.weight = { updatedAt: Date.now() + 100000, data: { entries: store.sections.weight.data.entries.concat([{ date: '2026-11-24', kg: 73.5 }]) } };
+      wlog.entries.push({ date: '2026-11-23', kg: 74.1 }); privMeta.weight = Date.now() + 50000;
+      await runPrivSync();
+      return { a1: a1, l1: l1, a2: a2, a3: store.sections.weight.data.entries.map((e) => e.date).join(','), l3: wlog.entries.map((e) => e.date).join(',') };
+    });
+    check('celular más nuevo + nube con un dato que el celular no tenía: se unen sin perder nada', r.a1 === '2026-11-20,2026-11-21,2026-11-22' && r.l1 === r.a1, r);
+    check('un borrado hecho en el celular se respeta si la nube no cambió', r.a2 === '2026-11-21,2026-11-22', r);
+    check('nube más nueva + dato sin subir en el celular: se unen', r.a3 === '2026-11-21,2026-11-22,2026-11-23,2026-11-24' && r.l3 === r.a3, r);
+    check('sin errores al unir datos privados', a.errors.length === 0, a.errors);
+    await a.close();
+  }
+
   console.log('Copia de seguridad');
   {
     const a = await open({ 'rutinas.weight.v1': WEIGHTS, 'rutinas.waist.v1': { entries: [{ date: '2026-10-30', cm: 90, hip: 98 }] } });

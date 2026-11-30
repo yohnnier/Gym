@@ -143,6 +143,20 @@ const PRIV_SECTIONS = {
   labs: { get: () => labs, set: (d) => { labs = d; try { localStorage.setItem(LAB_KEY, JSON.stringify(labs)); } catch (e) { /* */ } }, empty: (d) => !(d.records || []).length },
   dose: { get: () => dose, set: (d) => { dose = d && d.proxima ? d : null; try { if (dose) localStorage.setItem(DOSE_KEY, JSON.stringify(dose)); else localStorage.removeItem(DOSE_KEY); } catch (e) { /* */ } }, empty: (d) => !d }
 };
+// Une dos listas por clave: quedan todos los elementos; si la clave se repite gana "win"
+function unionBy(win, lose, key) {
+  const seen = new Set((win || []).map(key));
+  return (win || []).concat((lose || []).filter((x) => !seen.has(key(x)))).sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+}
+// Union de una seccion cuando cambiaron las dos copias (este celular y la nube, p. ej. un registro hecho desde el chat):
+// no se pierde nada de ninguna; en lo repetido gana "win" (la copia modificada mas recientemente).
+const PRIV_MERGE = {
+  weight: (w, l) => Object.assign({}, l, w, { entries: unionBy(w.entries, l.entries, (e) => e.date) }),
+  waist: (w, l) => Object.assign({}, l, w, { entries: unionBy(w.entries, l.entries, (e) => e.date) }),
+  cardio: (w, l) => Object.assign({}, l, w, { sessions: unionBy(w.sessions, l.sessions, (e) => e.id) }),
+  labs: (w, l) => Object.assign({}, l, w, { records: unionBy(w.records, l.records, (e) => e.id) }),
+  body: (w, l) => Object.assign({}, l, w, { controls: unionBy(w.controls, l.controls, (e) => e.id) })
+};
 function privError(status) {
   const e = new Error(
     status === 401 ? 'la llave no es válida o ya venció'
@@ -211,10 +225,28 @@ async function runPrivSync() {
         const sec = PRIV_SECTIONS[n], local = sec.get(), r = rs[n];
         let lm = privMeta[n] || 0;
         if (!lm && !sec.empty(local)) lm = privMeta[n] = Date.now(); // dato local que aun no se habia subido
-        if (r && (r.updatedAt || 0) > lm) { sec.set(r.data); privMeta[n] = r.updatedAt; out[n] = r; pulled = true; return; }
+        const seenKey = '_seen_' + n, seen = privMeta[seenKey] || 0; // version de la nube vista en la ultima sincronizacion
+        const merge = PRIV_MERGE[n];
+        if (r && (r.updatedAt || 0) > lm) {
+          // La nube es mas nueva. Si aqui tambien hubo cambios sin subir, se unen (sin perder lo de aqui)
+          if (merge && lm > seen && !sec.empty(local) && r.data) {
+            const m = merge(r.data, local);
+            if (JSON.stringify(m) !== JSON.stringify(r.data)) {
+              sec.set(m); lm = privMeta[n] = Date.now(); privMeta[seenKey] = lm; out[n] = { updatedAt: lm, data: m }; push = true; pulled = true; return;
+            }
+          }
+          sec.set(r.data); privMeta[n] = privMeta[seenKey] = r.updatedAt; out[n] = r; pulled = true; return;
+        }
         if (!r && sec.empty(local)) return;
-        out[n] = { updatedAt: lm, data: local };
-        if (!r || JSON.stringify(r.data) !== JSON.stringify(local)) push = true;
+        let data = local;
+        // Este celular es mas nuevo, pero la nube cambio desde la ultima vez (otro dispositivo o el chat): se unen
+        if (merge && r && r.data && (r.updatedAt || 0) !== seen && (r.updatedAt || 0) > 0) {
+          data = merge(local, r.data);
+          if (JSON.stringify(data) !== JSON.stringify(local)) { sec.set(data); pulled = true; }
+        }
+        out[n] = { updatedAt: lm, data: data };
+        privMeta[seenKey] = lm;
+        if (!r || JSON.stringify(r.data) !== JSON.stringify(data)) push = true;
       });
       try { localStorage.setItem(PRIV_META_KEY, JSON.stringify(privMeta)); } catch (e) { /* sin almacenamiento */ }
       if (push) {
