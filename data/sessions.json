@@ -5129,5 +5129,22 @@
    }
   ],
   "updatedAt": 1795884660016
+ },
+ {
+  "id": "mx7yj0firltib",
+  "date": "2026-12-03",
+  "createdAt": 1796326684398,
+  "routineId": "dia-pierna-b",
+  "source": "app",
+  "entries": [
+   {
+    "exerciseId": "extension-cuadriceps",
+    "set": 1,
+    "weight": 50,
+    "reps": 15,
+    "rpe": 9
+   }
+  ],
+  "updatedAt": 1796326690681
  }
 ]
