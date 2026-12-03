@@ -5164,8 +5164,15 @@
     "weight": 40,
     "reps": 12,
     "rpe": 9
+   },
+   {
+    "exerciseId": "hip-thrust",
+    "set": 2,
+    "weight": 40,
+    "reps": 11,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1796328389333
+  "updatedAt": 1796328560700
  }
 ]
