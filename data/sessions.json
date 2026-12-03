@@ -5171,8 +5171,22 @@
     "weight": 40,
     "reps": 11,
     "rpe": 9
+   },
+   {
+    "exerciseId": "hip-thrust",
+    "set": 3,
+    "weight": 40,
+    "reps": 11,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "curl-femoral",
+    "set": 1,
+    "weight": 60,
+    "reps": 15,
+    "rpe": null
    }
   ],
-  "updatedAt": 1796328560700
+  "updatedAt": 1796329083365
  }
 ]
