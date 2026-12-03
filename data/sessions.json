@@ -5199,8 +5199,15 @@
     "weight": 60,
     "reps": 15,
     "rpe": 9
+   },
+   {
+    "exerciseId": "abductores",
+    "set": 1,
+    "weight": 15,
+    "reps": 22,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1796329088824
+  "updatedAt": 1796329246117
  }
 ]
