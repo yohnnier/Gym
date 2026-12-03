@@ -5220,8 +5220,15 @@
     "weight": 35,
     "reps": 20,
     "rpe": 9
+   },
+   {
+    "exerciseId": "pantorrillas",
+    "set": 2,
+    "weight": 35,
+    "reps": 19,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1796329962475
+  "updatedAt": 1796330393403
  }
 ]
