@@ -5185,8 +5185,22 @@
     "weight": 60,
     "reps": 15,
     "rpe": null
+   },
+   {
+    "exerciseId": "curl-femoral",
+    "set": 2,
+    "weight": 60,
+    "reps": 15,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "curl-femoral",
+    "set": 3,
+    "weight": 60,
+    "reps": 15,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1796329083365
+  "updatedAt": 1796329088824
  }
 ]
