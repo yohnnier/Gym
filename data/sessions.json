@@ -5213,8 +5213,15 @@
     "weight": 15,
     "reps": 22,
     "rpe": 9
+   },
+   {
+    "exerciseId": "pantorrillas",
+    "set": 1,
+    "weight": 35,
+    "reps": 20,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1796329786245
+  "updatedAt": 1796329962475
  }
 ]
