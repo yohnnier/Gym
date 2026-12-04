@@ -5258,8 +5258,22 @@
     "weight": 40,
     "reps": 11,
     "rpe": 9
+   },
+   {
+    "exerciseId": "jalon-pecho",
+    "set": 1,
+    "weight": 40,
+    "reps": 12,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "jalon-pecho",
+    "set": 2,
+    "weight": 45,
+    "reps": 11,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1796418566460
+  "updatedAt": 1796418717779
  }
 ]
