@@ -2731,6 +2731,110 @@
    "carb": 35,
    "fat": 0.3,
    "notes": "supuestos: jalea normal (no light)"
+  },
+  {
+   "id": "2026-12-04-desayuno",
+   "date": "2026-12-04",
+   "meal": "desayuno",
+   "items": [
+    {
+     "food": "Yogurt griego",
+     "g": 200,
+     "kcal": 130,
+     "prot": 17.6,
+     "carb": 11.8,
+     "fat": 1.4
+    },
+    {
+     "food": "Fruta congelada en trozos",
+     "g": 100,
+     "kcal": 50,
+     "prot": 0.7,
+     "carb": 12,
+     "fat": 0.3
+    },
+    {
+     "food": "Proteina vegana Revitta (1 medida)",
+     "g": 33,
+     "kcal": 119,
+     "prot": 24.0,
+     "carb": 2.6,
+     "fat": 1.4
+    }
+   ],
+   "kcal": 299,
+   "prot": 42.3,
+   "carb": 26.4,
+   "fat": 3.1,
+   "notes": "supuestos: ~100 g de fruta congelada mixta"
+  },
+  {
+   "id": "2026-12-04-almuerzo",
+   "date": "2026-12-04",
+   "meal": "almuerzo",
+   "items": [
+    {
+     "food": "Carne de vacuno asada (cocida)",
+     "g": 280,
+     "kcal": 644,
+     "prot": 75.6,
+     "carb": 0,
+     "fat": 36.4
+    },
+    {
+     "food": "Ravioli Rana 4 quesos (media porcion, ~125 g)",
+     "g": 125,
+     "kcal": 328,
+     "prot": 13.8,
+     "carb": 22.5,
+     "fat": 20
+    }
+   ],
+   "kcal": 972,
+   "prot": 89.4,
+   "carb": 22.5,
+   "fat": 56.4,
+   "notes": "supuestos: corte de grasa media ~230 kcal/100 g; 'media porcion' = la mitad del envase de 250 g: 125 g a ~262 kcal/100 g segun etiqueta Rana Chile, sin salsa aparte"
+  },
+  {
+   "id": "2026-12-04-queque",
+   "date": "2026-12-04",
+   "meal": "colacion",
+   "items": [
+    {
+     "food": "Queque",
+     "g": 100,
+     "kcal": 380,
+     "prot": 5.5,
+     "carb": 52,
+     "fat": 17
+    }
+   ],
+   "kcal": 380,
+   "prot": 5.5,
+   "carb": 52,
+   "fat": 17,
+   "notes": "supuestos: queque casero tipo marmol ~380 kcal/100 g"
+  },
+  {
+   "id": "2026-12-04-revitta",
+   "date": "2026-12-04",
+   "meal": "colacion",
+   "items": [
+    {
+     "food": "Proteina vegana Revitta (1 medida)",
+     "g": 33,
+     "kcal": 119,
+     "prot": 24.0,
+     "carb": 2.6,
+     "fat": 1.4
+    }
+   ],
+   "kcal": 119,
+   "prot": 24.0,
+   "carb": 2.6,
+   "fat": 1.4,
+   "notes": "scoop de proteina de la tarde"
   }
  ]
 }
