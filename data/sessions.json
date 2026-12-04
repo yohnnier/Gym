@@ -4732,21 +4732,21 @@
    {
     "exerciseId": "press-hombro-maquina",
     "set": 1,
-    "weight": 20,
+    "weight": 10,
     "reps": 20,
     "rpe": 9
    },
    {
     "exerciseId": "press-hombro-maquina",
     "set": 2,
-    "weight": 30,
+    "weight": 15,
     "reps": 12,
     "rpe": 10
    },
    {
     "exerciseId": "press-hombro-maquina",
     "set": 3,
-    "weight": 30,
+    "weight": 15,
     "reps": 11,
     "rpe": 10
    },
@@ -4821,7 +4821,7 @@
     "rpe": 9
    }
   ],
-  "updatedAt": 1795532607953
+  "updatedAt": 1796419437279
  },
  {
   "id": "mwxzh0aal0s29",
