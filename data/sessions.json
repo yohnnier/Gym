@@ -5279,8 +5279,15 @@
     "weight": 45,
     "reps": 11,
     "rpe": 10
+   },
+   {
+    "exerciseId": "press-hombro-maquina",
+    "set": 1,
+    "weight": 30,
+    "reps": 12,
+    "rpe": null
    }
   ],
-  "updatedAt": 1796419148093
+  "updatedAt": 1796419759752
  }
 ]
