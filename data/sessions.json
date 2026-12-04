@@ -5279,8 +5279,85 @@
     "weight": 45,
     "reps": 11,
     "rpe": 10
+   },
+   {
+    "exerciseId": "press-hombro-maquina",
+    "set": 1,
+    "weight": 15,
+    "reps": 13,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "press-hombro-maquina",
+    "set": 2,
+    "weight": 15,
+    "reps": 14,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "press-hombro-maquina",
+    "set": 3,
+    "weight": 15,
+    "reps": 15,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "remo-lineal",
+    "set": 1,
+    "weight": 35,
+    "reps": 8,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "extension-polea",
+    "set": 1,
+    "weight": 125,
+    "reps": 10,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "extension-polea",
+    "set": 2,
+    "weight": 125,
+    "reps": 10,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "extension-polea",
+    "set": 3,
+    "weight": 125,
+    "reps": 10,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "remo-lineal",
+    "set": 2,
+    "weight": 35,
+    "reps": 8,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "remo-lineal",
+    "set": 3,
+    "weight": 35,
+    "reps": 8,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "curl-polea",
+    "set": 1,
+    "weight": 125,
+    "reps": 10,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "curl-polea",
+    "set": 2,
+    "weight": 120,
+    "reps": 10,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1796419148093
+  "updatedAt": 1796422655537
  }
 ]
