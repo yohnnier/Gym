@@ -5342,8 +5342,15 @@
     "weight": 35,
     "reps": 8,
     "rpe": 10
+   },
+   {
+    "exerciseId": "curl-polea",
+    "set": 1,
+    "weight": 125,
+    "reps": 10,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1796422564797
+  "updatedAt": 1796422637339
  }
 ]
