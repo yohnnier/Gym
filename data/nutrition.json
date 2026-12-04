@@ -2782,19 +2782,19 @@
      "fat": 36.4
     },
     {
-     "food": "Ravioli Rana 4 quesos (media porcion, ~125 g)",
+     "food": "Ravioli Rana 4 quesos (media bolsa, 125 g)",
      "g": 125,
-     "kcal": 328,
-     "prot": 13.8,
-     "carb": 22.5,
-     "fat": 20
+     "kcal": 314,
+     "prot": 12.5,
+     "carb": 46.3,
+     "fat": 8.8
     }
    ],
-   "kcal": 972,
-   "prot": 89.4,
-   "carb": 22.5,
-   "fat": 56.4,
-   "notes": "supuestos: corte de grasa media ~230 kcal/100 g; 'media porcion' = la mitad del envase de 250 g: 125 g a ~262 kcal/100 g segun etiqueta Rana Chile, sin salsa aparte"
+   "kcal": 958,
+   "prot": 88.1,
+   "carb": 46.3,
+   "fat": 45.2,
+   "notes": "supuestos: corte de grasa media ~230 kcal/100 g; ravioli segun etiqueta (media bolsa 125 g, pasta cocida sin salsa ni queso extra)"
   },
   {
    "id": "2026-12-04-queque",
