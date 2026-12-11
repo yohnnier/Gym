@@ -5390,5 +5390,22 @@
    }
   ],
   "updatedAt": 1796647481894
+ },
+ {
+  "id": "mxjfbx4qgfb34",
+  "date": "2026-12-11",
+  "createdAt": 1797020034938,
+  "routineId": "dia-torso-b",
+  "source": "app",
+  "entries": [
+   {
+    "exerciseId": "press-inclinado",
+    "set": 1,
+    "weight": 25,
+    "reps": 5,
+    "rpe": null
+   }
+  ],
+  "updatedAt": 1797020034939
  }
 ]
