@@ -5533,8 +5533,15 @@
     "weight": 90,
     "reps": 10,
     "rpe": 9
+   },
+   {
+    "exerciseId": "extension-polea-sobre-cabeza",
+    "set": 1,
+    "weight": 70,
+    "reps": 14,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1797023970360
+  "updatedAt": 1797024074762
  }
 ]
