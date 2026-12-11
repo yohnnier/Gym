@@ -5434,13 +5434,6 @@
     "rpe": 9
    },
    {
-    "exerciseId": "face-pull",
-    "set": 2,
-    "weight": 58,
-    "reps": 12,
-    "rpe": 10
-   },
-   {
     "exerciseId": "pullover-polea",
     "set": 2,
     "weight": 155,
@@ -5512,8 +5505,15 @@
     "weight": 10,
     "reps": 14,
     "rpe": 10
+   },
+   {
+    "exerciseId": "face-pull",
+    "set": 2,
+    "weight": 58,
+    "reps": 15,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1797022920268
+  "updatedAt": 1797023442759
  }
 ]
