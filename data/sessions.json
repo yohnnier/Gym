@@ -5418,8 +5418,15 @@
     "weight": 15,
     "reps": 15,
     "rpe": 10
+   },
+   {
+    "exerciseId": "pullover-polea",
+    "set": 1,
+    "weight": 155,
+    "reps": 12,
+    "rpe": 8
    }
   ],
-  "updatedAt": 1797020383604
+  "updatedAt": 1797020580529
  }
 ]
