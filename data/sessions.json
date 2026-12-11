@@ -5404,8 +5404,15 @@
     "weight": 25,
     "reps": 5,
     "rpe": 9
+   },
+   {
+    "exerciseId": "press-inclinado",
+    "set": 2,
+    "weight": 25,
+    "reps": 6,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1797020216773
+  "updatedAt": 1797020235750
  }
 ]
