@@ -5618,10 +5618,10 @@
     "exerciseId": "abductores",
     "set": 1,
     "weight": 15,
-    "reps": 23,
-    "rpe": null
+    "reps": 20,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1797087718162
+  "updatedAt": 1797087893868
  }
 ]
