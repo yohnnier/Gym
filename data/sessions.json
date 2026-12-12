@@ -5557,8 +5557,22 @@
     "weight": 40,
     "reps": 12,
     "rpe": null
+   },
+   {
+    "exerciseId": "hip-thrust",
+    "set": 2,
+    "weight": 40,
+    "reps": 12,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "hip-thrust",
+    "set": 3,
+    "weight": 40,
+    "reps": 12,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1797084171420
+  "updatedAt": 1797084996170
  }
 ]
