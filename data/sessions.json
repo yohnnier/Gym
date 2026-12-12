@@ -5627,8 +5627,29 @@
     "weight": 15,
     "reps": 20,
     "rpe": 9
+   },
+   {
+    "exerciseId": "pantorrillas",
+    "set": 1,
+    "weight": 35,
+    "reps": 20,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "pantorrillas",
+    "set": 2,
+    "weight": 35,
+    "reps": 20,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "pantorrillas",
+    "set": 3,
+    "weight": 35,
+    "reps": 20,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1797088224056
+  "updatedAt": 1797089284080
  }
 ]
