@@ -5543,5 +5543,22 @@
    }
   ],
   "updatedAt": 1797024074762
+ },
+ {
+  "id": "mxkhil5oafpcs",
+  "date": "2026-12-12",
+  "createdAt": 1797084171420,
+  "routineId": "dia-pierna-b",
+  "source": "app",
+  "entries": [
+   {
+    "exerciseId": "hip-thrust",
+    "set": 1,
+    "weight": 40,
+    "reps": 12,
+    "rpe": null
+   }
+  ],
+  "updatedAt": 1797084171420
  }
 ]
