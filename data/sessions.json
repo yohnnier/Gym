@@ -5571,8 +5571,15 @@
     "weight": 40,
     "reps": 12,
     "rpe": 10
+   },
+   {
+    "exerciseId": "extension-cuadriceps",
+    "set": 1,
+    "weight": 57.5,
+    "reps": 12,
+    "rpe": null
    }
   ],
-  "updatedAt": 1797084996170
+  "updatedAt": 1797085654687
  }
 ]
