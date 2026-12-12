@@ -5648,8 +5648,15 @@
     "weight": 35,
     "reps": 20,
     "rpe": 10
+   },
+   {
+    "exerciseId": "rollout-rodante",
+    "set": 1,
+    "weight": null,
+    "reps": 12,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1797089284080
+  "updatedAt": 1797090031049
  }
 ]
