@@ -9,7 +9,7 @@ function renderProg(root) {
     h('div', { class: 'stat' }, h('b', {}, all.filter((x) => daysSince(x.date) < 7).length), h('span', {}, 'Sesiones en 7 días')),
     h('div', { class: 'stat' }, h('b', {}, all.filter((x) => x.date.slice(0, 7) === monthKey).length), h('span', {}, 'Este mes')),
     h('div', { class: 'stat' }, h('b', {}, all.reduce((t, x) => t + x.entries.length, 0)), h('span', {}, 'Series en total'))));
-  root.append(h('div', { class: 'section-title' }, 'Cuerpo'), bodyPlanCard());
+  root.append(h('div', { class: 'section-title' }, 'Cuerpo'), balanceCard() || '', bodyPlanCard());
   root.append(h('div', { class: 'section-title' }, 'Esta semana'), weeklyEvalCard(), nutWeekCard());
   const vol = weeklyVolume();
   // Lumbar y trapecio no estan en el plan: solo se muestran si tienen series
@@ -327,6 +327,25 @@ function trendChart(o) {
   if (cur) box.append(h('p', { class: 'chart-cap small' }, h('b', {}, 'Hoy: ' + f(cur.v) + ' ' + o.unit), useMark ? ' (último control Fitdays)' : o.avg.length ? ' (promedio 7 días)' : '',
     planNow != null ? h('span', { class: 'muted' }, ' · el plan esperaba ' + f(planNow) + ' ' + o.unit + ' (punto gris)') : null));
   return box;
+}
+// Tarjeta fija: balance total desde el primer control Fitdays hasta el ultimo (grasa perdida, musculo ganado)
+function balanceCard() {
+  const cs = (body.controls || []).filter((c) => c.grasa != null && c.peso).slice().sort((a, b) => (a.date < b.date ? -1 : 1));
+  if (cs.length < 2) return null;
+  const a = cs[0], z = cs[cs.length - 1];
+  const r1 = (v) => fmt(Math.round(v * 10) / 10);
+  const fatA = a.masaGrasa != null ? a.masaGrasa : a.peso * a.grasa / 100, fatZ = z.masaGrasa != null ? z.masaGrasa : z.peso * z.grasa / 100;
+  const dFat = fatZ - fatA, dMus = (z.musculo != null && a.musculo != null) ? z.musculo - a.musculo : null;
+  const sg = (v, u) => (v > 0 ? '+' : '') + r1(v) + ' ' + u;
+  const big = (icon, val, lbl, cls) => h('div', { class: 'bal-cell' }, h('div', { class: 'bal-val ' + (cls || '') }, icon + ' ' + val), h('div', { class: 'muted small' }, lbl));
+  const card = h('section', { class: 'card' }, h('strong', {}, '📊 Tu cambio desde el primer control'),
+    h('p', { class: 'muted small', style: 'margin:4px 0 10px' }, fmtDate(a.date) + ' → ' + fmtDate(z.date) + ' (Fitdays, misma báscula)'),
+    h('div', { class: 'bal-row' },
+      big('🔥', sg(dFat, 'kg'), 'de grasa', 'down'),
+      dMus != null ? big('💪', sg(dMus, 'kg'), 'de músculo', 'up') : null,
+      big('', r1(a.grasa) + ' → ' + r1(z.grasa) + ' %', 'grasa corporal', '')));
+  if (a.visceral != null && z.visceral != null) card.append(h('p', { class: 'muted small', style: 'margin:8px 0 0' }, 'Grasa visceral ' + a.visceral + ' → ' + z.visceral + ' · perdiste ' + r1(-dFat) + ' kg de grasa' + (dMus != null ? ' y ganaste ' + r1(dMus) + ' kg de músculo' : '') + '.'));
+  return card;
 }
 function bodyPlanCard() {
   const S = bodyPlanStart(), today = todayISO(), recs = bodyRecords();

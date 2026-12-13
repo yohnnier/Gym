@@ -1,4 +1,4 @@
-const CACHE = 'rutinas-v120';
+const CACHE = 'rutinas-v121';
 const ASSETS = [
   './',
   './index.html',

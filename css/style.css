@@ -689,3 +689,10 @@ table.sets tr.row-meta td { border-top: 2px solid var(--accent); background: var
 .chart-ctl.last { animation: rt-blink 1.3s ease-in-out infinite; }
 .chart-goal-pt { animation: rt-blink 1.3s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .chart-ctl.last, .chart-goal-pt { animation: none; } }
+.bal-row { display: flex; gap: 8px; }
+.bal-cell { flex: 1; text-align: center; padding: 10px 4px; background: var(--accent-soft); border-radius: 10px; }
+.bal-val { font-size: 17px; font-weight: 700; }
+.bal-val.down { color: #10b981; }
+.bal-val.up { color: #0d9488; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .bal-val.up { color: #2dd4bf; } }
+:root[data-theme="dark"] .bal-val.up { color: #2dd4bf; }
