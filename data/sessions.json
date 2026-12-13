@@ -5763,8 +5763,22 @@
     "weight": 20,
     "reps": 14,
     "rpe": 9
+   },
+   {
+    "exerciseId": "elevaciones-laterales-polea",
+    "set": 2,
+    "weight": 20,
+    "reps": 14,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "elevaciones-laterales-polea",
+    "set": 3,
+    "weight": 20,
+    "reps": 14,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1797178587449
+  "updatedAt": 1797179124256
  }
 ]
