@@ -314,15 +314,17 @@ function trendChart(o) {
       '<text x="' + gx.toFixed(1) + '" y="' + (gy + 15).toFixed(1) + '" class="chart-date" text-anchor="middle">meta</text>';
   }
   // Valor actual: el promedio de 7 dias si existe; si no, el ultimo dato diario
-  const cur = o.avg.length ? o.avg[o.avg.length - 1] : o.pts.length ? o.pts.slice().sort((p1, p2) => (p1.date < p2.date ? -1 : 1)).pop() : null;
+  const lastMark = marks.length ? marks.slice().sort((p1, p2) => (p1.date < p2.date ? -1 : 1)).pop() : null;
+  const useMark = o.curPreferMarks && lastMark;
+  const cur = useMark ? lastMark : o.avg.length ? o.avg[o.avg.length - 1] : o.pts.length ? o.pts.slice().sort((p1, p2) => (p1.date < p2.date ? -1 : 1)).pop() : null;
   const planNow = o.today && o.planAt ? o.planAt(o.today) : null;
-  if (o.plan.length) { const pe = o.plan[o.plan.length - 1]; svg += '<text x="' + (W - R) + '" y="' + (y(pe.v) + 14).toFixed(1) + '" class="chart-val" text-anchor="end">' + esc(f(pe.v)) + '</text>'; }
+  if (o.plan.length && !o.goalPt) { const pe = o.plan[o.plan.length - 1]; svg += '<text x="' + (W - R) + '" y="' + (y(pe.v) + 14).toFixed(1) + '" class="chart-val" text-anchor="end">' + esc(f(pe.v)) + '</text>'; }
   svg += '<text x="' + L + '" y="' + (H - 6) + '" class="chart-date">' + dd(t0) + '</text><text x="' + (W - R) + '" y="' + (H - 6) + '" class="chart-date" text-anchor="end">' + dd(t1) + '</text>';
   svg += '</svg>';
   const box = h('div', { class: 'chart-box' });
   box.innerHTML = svg;
   // Debajo, en texto: el valor actual y lo que esperaba el plan para hoy (el punto gris)
-  if (cur) box.append(h('p', { class: 'chart-cap small' }, h('b', {}, 'Hoy: ' + f(cur.v) + ' ' + o.unit), o.avg.length ? ' (promedio 7 días)' : '',
+  if (cur) box.append(h('p', { class: 'chart-cap small' }, h('b', {}, 'Hoy: ' + f(cur.v) + ' ' + o.unit), useMark ? ' (último control Fitdays)' : o.avg.length ? ' (promedio 7 días)' : '',
     planNow != null ? h('span', { class: 'muted' }, ' · el plan esperaba ' + f(planNow) + ' ' + o.unit + ' (punto gris)') : null));
   return box;
 }
@@ -371,7 +373,7 @@ function bodyPlanCard() {
     ['% de grasa', trendChart({ range: range, today: today, label: 'Porcentaje de grasa', unit: '%', pts: daily.filter((e) => e.grasa != null).map((e) => ({ date: e.date, v: e.grasa })), marks: ctls.filter((c) => c.grasa != null).map((c) => ({ date: c.date, v: c.grasa })), avg: avgPts('grasa'), plan: planPts((p) => p.grasa), goal: goal1, planAt: pa((p) => p.grasa), goalPt: gfat ? { date: goalDate, v: gfat.grasa } : null })],
     ['Grasa (kg)', trendChart({ range: range, today: today, label: 'Kilos de grasa', unit: 'kg', pts: daily.filter((e) => e.fatKg != null).map((e) => ({ date: e.date, v: e.fatKg })), marks: ctls.filter((c) => c.fatKg != null).map((c) => ({ date: c.date, v: c.fatKg })), avg: avgPts('fatKg'), plan: planPts((p) => p.fat), planAt: pa((p) => p.fat), goalPt: gfat ? { date: goalDate, v: gfat.fat } : null })],
     ['Masa muscular (kg)', trendChart({ range: range, today: today, label: 'Masa muscular', unit: 'kg', pts: daily.filter((e) => e.musculo != null).map((e) => ({ date: e.date, v: e.musculo })), marks: ctls.filter((c) => c.musculo != null).map((c) => ({ date: c.date, v: c.musculo })), avg: avgPts('musculo'),
-      plan: S && S.musculo != null ? planPts((p) => S.musculo + (p.lean - (S.kg - S.kg * S.grasa / 100))) : [], planAt: S && S.musculo != null ? pa((p) => S.musculo + (p.lean - (S.kg - S.kg * S.grasa / 100))) : null, goalPt: (S && S.musculo != null && gfat) ? { date: goalDate, v: S.musculo + (gfat.lean - (S.kg - S.kg * S.grasa / 100)) } : null })],
+      plan: S && S.musculo != null ? planPts((p) => S.musculo + (p.lean - (S.kg - S.kg * S.grasa / 100))) : [], planAt: S && S.musculo != null ? pa((p) => S.musculo + (p.lean - (S.kg - S.kg * S.grasa / 100))) : null, curPreferMarks: true, goalPt: (S && S.musculo != null && gfat) ? { date: goalDate, v: S.musculo + (gfat.lean - (S.kg - S.kg * S.grasa / 100)) } : null })],
     ['Peso (kg)', trendChart({ range: range, today: today, label: 'Peso', unit: 'kg', pts: daily.map((e) => ({ date: e.date, v: e.kg })), marks: ctls.map((c) => ({ date: c.date, v: c.kg })), avg: avgPts('kg'), plan: planPts((p) => p.kg), planAt: pa((p) => p.kg), goalPt: gfat ? { date: goalDate, v: gfat.kg } : null })],
     ['Cintura (cm)', trendChart({ range: range, today: today, label: 'Cintura semanal', unit: 'cm', pts: waistSorted().map((e) => ({ date: e.date, v: e.cm })), avg: [], plan: [], goal: alt ? Math.round(alt / 2) : null })]
   ];
