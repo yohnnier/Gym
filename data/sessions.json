@@ -5784,8 +5784,15 @@
     "weight": 115,
     "reps": 10,
     "rpe": 9
+   },
+   {
+    "exerciseId": "extension-polea",
+    "set": 2,
+    "weight": 115,
+    "reps": 10,
+    "rpe": null
    }
   ],
-  "updatedAt": 1797179202112
+  "updatedAt": 1797179538700
  }
 ]
