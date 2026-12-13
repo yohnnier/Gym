@@ -5714,8 +5714,15 @@
     "weight": 45,
     "reps": 12,
     "rpe": 10
+   },
+   {
+    "exerciseId": "remo-lineal",
+    "set": 1,
+    "weight": 35,
+    "reps": 11,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1797176098329
+  "updatedAt": 1797176630751
  }
 ]
