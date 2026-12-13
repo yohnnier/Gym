@@ -681,3 +681,7 @@ ul.plain li { margin: 4px 0; }
 .chart-cap { margin: 2px 4px 0; }
 
 table.sets tr.row-meta td { border-top: 2px solid var(--accent); background: var(--accent-soft); }
+.chart-goal-pt { fill: var(--warm); stroke: var(--bg); stroke-width: 1; }
+.chart-val.goal { fill: var(--warm); font-weight: 700; }
+.chart-gap { stroke: var(--warm); stroke-width: 1; stroke-dasharray: 2 3; opacity: .55; }
+.chart-ctl-pulse { fill: none; stroke: var(--accent); stroke-width: 2; }
