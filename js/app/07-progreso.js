@@ -369,8 +369,21 @@ function bodyPlanCard() {
           now && now.grasa != null ? h('div', { class: 'muted small' }, r1(now.grasa) + ' %' + (i ? (now.grasa <= p.grasa + 0.5 ? ' ✓' : ' · atrasado') : '')) : null)));
       if (p.grasa <= goalN + 0.05) break;
     }
+    // Fila(s) de meta al final: para cada % de grasa objetivo, el peso y la grasa que tendrias, cuanto falta hoy y la fecha estimada
+    const nowG = bodyNow(today);
+    BODY_PLAN.goals.forEach((g) => {
+      const dG = bodyPlanDateFor(g, S); if (!dG) return;
+      const pg = bodyPlanAt(dG, S);
+      const faltaKg = nowG && nowG.fatKg != null ? nowG.fatKg - pg.fat : null;
+      const llego = faltaKg != null && faltaKg <= 0.1;
+      tb.append(h('tr', { class: 'row-meta' },
+        h('td', {}, h('b', {}, '🎯 Meta ' + g + ' %'), h('div', { class: 'muted small' }, dG > today ? '≈ ' + fmtDate(dG) : 'prevista ' + fmtDate(dG))),
+        h('td', { class: 'num' }, r1(pg.kg) + ' kg', h('div', { class: 'muted small' }, r1(pg.fat) + ' kg grasa')),
+        h('td', { class: 'num' }, llego ? '✓ lograda' : faltaKg != null ? 'faltan ' + r1(faltaKg) + ' kg' : '—',
+          faltaKg != null && !llego ? h('div', { class: 'muted small' }, 'de grasa') : null)));
+    });
     card.append(h('details', { class: 'chart-table' }, h('summary', { class: 'muted small' }, 'Meta de cada mes'),
-      h('table', { class: 'sets' }, h('thead', {}, h('tr', {}, h('th', {}, 'Mes'), h('th', { class: 'num' }, 'Plan'), h('th', { class: 'num' }, 'Real'))), tb)));
+      h('table', { class: 'sets' }, h('thead', {}, h('tr', {}, h('th', {}, 'Mes'), h('th', { class: 'num' }, 'Plan'), h('th', { class: 'num' }, 'Real / falta'))), tb)));
   }
   // Historial completo de registros, del mas reciente al primero
   const hb = h('tbody');

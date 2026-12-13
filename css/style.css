@@ -679,3 +679,5 @@ ul.plain li { margin: 4px 0; }
 .chart-today { stroke: var(--line); stroke-width: 1; }
 .chart-plan-now { fill: var(--muted); }
 .chart-cap { margin: 2px 4px 0; }
+
+table.sets tr.row-meta td { border-top: 2px solid var(--accent); background: var(--accent-soft); }
