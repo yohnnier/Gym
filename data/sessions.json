@@ -5791,8 +5791,29 @@
     "weight": 115,
     "reps": 10,
     "rpe": 10
+   },
+   {
+    "exerciseId": "curl-polea",
+    "set": 1,
+    "weight": 120,
+    "reps": 11,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "curl-polea",
+    "set": 2,
+    "weight": 120,
+    "reps": 11,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "curl-polea",
+    "set": 3,
+    "weight": 120,
+    "reps": 11,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1797179558544
+  "updatedAt": 1797179578945
  }
 ]
