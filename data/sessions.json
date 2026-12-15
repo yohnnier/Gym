@@ -5892,8 +5892,29 @@
     "weight": 65,
     "reps": 13,
     "rpe": 10
+   },
+   {
+    "exerciseId": "hiperextension-45",
+    "set": 1,
+    "weight": 15,
+    "reps": 15,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "hiperextension-45",
+    "set": 2,
+    "weight": 15,
+    "reps": 13,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "hiperextension-45",
+    "set": 3,
+    "weight": 15,
+    "reps": 15,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1797365761275
+  "updatedAt": 1797366486981
  }
 ]
