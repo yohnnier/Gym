@@ -5850,8 +5850,29 @@
     "weight": 25,
     "reps": 12,
     "rpe": 9
+   },
+   {
+    "exerciseId": "prensa",
+    "set": 1,
+    "weight": 85,
+    "reps": 12,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "prensa",
+    "set": 2,
+    "weight": 85,
+    "reps": 14,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "prensa",
+    "set": 3,
+    "weight": 85,
+    "reps": 20,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1797362944475
+  "updatedAt": 1797364451033
  }
 ]
