@@ -5843,8 +5843,15 @@
     "weight": 25,
     "reps": 12,
     "rpe": 9
+   },
+   {
+    "exerciseId": "sentadilla-pendular",
+    "set": 3,
+    "weight": 25,
+    "reps": 12,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1797362513427
+  "updatedAt": 1797362944475
  }
 ]
