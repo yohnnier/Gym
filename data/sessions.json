@@ -5999,9 +5999,37 @@
     "set": 1,
     "weight": 77.5,
     "reps": 12,
-    "rpe": null
+    "rpe": 10
+   },
+   {
+    "exerciseId": "aperturas-peck-deck",
+    "set": 2,
+    "weight": 77.5,
+    "reps": 12,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "elevaciones-laterales",
+    "set": 1,
+    "weight": 10,
+    "reps": 15,
+    "rpe": 8
+   },
+   {
+    "exerciseId": "elevaciones-laterales",
+    "set": 2,
+    "weight": 10,
+    "reps": 17,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "elevaciones-laterales",
+    "set": 3,
+    "weight": 10,
+    "reps": 15,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1797613821533
+  "updatedAt": 1797616328113
  }
 ]
