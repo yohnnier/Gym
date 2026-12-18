@@ -6042,8 +6042,15 @@
     "weight": 58,
     "reps": 16,
     "rpe": 10
+   },
+   {
+    "exerciseId": "curl-martillo-polea",
+    "set": 1,
+    "weight": 90,
+    "reps": 11,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1797616936834
+  "updatedAt": 1797617027814
  }
 ]
