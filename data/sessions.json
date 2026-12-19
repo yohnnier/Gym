@@ -6143,8 +6143,15 @@
     "weight": 15,
     "reps": 21,
     "rpe": 9
+   },
+   {
+    "exerciseId": "curl-femoral",
+    "set": 1,
+    "weight": 65,
+    "reps": 14,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1797697779969
+  "updatedAt": 1797697838636
  }
 ]
