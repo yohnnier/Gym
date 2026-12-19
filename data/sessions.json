@@ -6073,5 +6073,36 @@
    }
   ],
   "updatedAt": 1797617425453
+ },
+ {
+  "id": "mxultz4nubp66",
+  "date": "2026-12-19",
+  "createdAt": 1797696082967,
+  "routineId": "dia-pierna-b",
+  "source": "app",
+  "entries": [
+   {
+    "exerciseId": "hip-thrust",
+    "set": 1,
+    "weight": 42.5,
+    "reps": 10,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "hip-thrust",
+    "set": 2,
+    "weight": 42.5,
+    "reps": 10,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "hip-thrust",
+    "set": 3,
+    "weight": 42.5,
+    "reps": 10,
+    "rpe": 9
+   }
+  ],
+  "updatedAt": 1797696088001
  }
 ]
