@@ -6237,8 +6237,29 @@
     "weight": 45,
     "reps": 12,
     "rpe": null
+   },
+   {
+    "exerciseId": "remo-lineal",
+    "set": 1,
+    "weight": 40,
+    "reps": 8,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "remo-lineal",
+    "set": 2,
+    "weight": 40,
+    "reps": 8,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "remo-lineal",
+    "set": 3,
+    "weight": 40,
+    "reps": 8,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1797888772526
+  "updatedAt": 1797889390956
  }
 ]
