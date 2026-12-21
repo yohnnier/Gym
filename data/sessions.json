@@ -6195,8 +6195,29 @@
     "weight": 40,
     "reps": 8,
     "rpe": null
+   },
+   {
+    "exerciseId": "press-hombro-maquina",
+    "set": 1,
+    "weight": 15,
+    "reps": 8,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "press-hombro-maquina",
+    "set": 2,
+    "weight": 15,
+    "reps": 8,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "press-hombro-maquina",
+    "set": 3,
+    "weight": 15,
+    "reps": 8,
+    "rpe": null
    }
   ],
-  "updatedAt": 1797887492649
+  "updatedAt": 1797887776674
  }
 ]
