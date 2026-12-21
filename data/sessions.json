@@ -6167,5 +6167,36 @@
    }
   ],
   "updatedAt": 1797698602985
+ },
+ {
+  "id": "mxxrsgvs5wjzw",
+  "date": "2026-12-21",
+  "createdAt": 1797887488888,
+  "routineId": "dia-torso-a",
+  "source": "app",
+  "entries": [
+   {
+    "exerciseId": "press-pecho-maquina",
+    "set": 1,
+    "weight": 40,
+    "reps": 8,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "press-pecho-maquina",
+    "set": 2,
+    "weight": 40,
+    "reps": 8,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "press-pecho-maquina",
+    "set": 3,
+    "weight": 40,
+    "reps": 8,
+    "rpe": null
+   }
+  ],
+  "updatedAt": 1797887492649
  }
 ]
