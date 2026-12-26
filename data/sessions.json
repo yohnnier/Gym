@@ -6324,8 +6324,36 @@
     "weight": 65,
     "reps": 15,
     "rpe": 9
+   },
+   {
+    "exerciseId": "pantorrillas-prensa",
+    "set": 1,
+    "weight": 37.5,
+    "reps": 10,
+    "rpe": null
+   },
+   {
+    "exerciseId": "hiperextension-45",
+    "set": 1,
+    "weight": 15,
+    "reps": 16,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "hiperextension-45",
+    "set": 2,
+    "weight": 15,
+    "reps": 14,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "hiperextension-45",
+    "set": 3,
+    "weight": 15,
+    "reps": 16,
+    "rpe": 9
    }
   ],
-  "updatedAt": 1798298275059
+  "updatedAt": 1798299537875
  }
 ]
