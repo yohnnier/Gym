@@ -6261,5 +6261,57 @@
    }
   ],
   "updatedAt": 1797889390956
+ },
+ {
+  "id": "my4k60lji1968",
+  "date": "2026-12-26",
+  "createdAt": 1798297947271,
+  "routineId": "dia-pierna-a",
+  "source": "app",
+  "entries": [
+   {
+    "exerciseId": "prensa",
+    "set": 1,
+    "weight": 90,
+    "reps": 10,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "sentadilla-pendular",
+    "set": 1,
+    "weight": 27.5,
+    "reps": 8,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "sentadilla-pendular",
+    "set": 2,
+    "weight": 27.5,
+    "reps": 8,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "sentadilla-pendular",
+    "set": 3,
+    "weight": 27.5,
+    "reps": 8,
+    "rpe": 9
+   },
+   {
+    "exerciseId": "prensa",
+    "set": 2,
+    "weight": 90,
+    "reps": 10,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "prensa",
+    "set": 3,
+    "weight": 90,
+    "reps": 10,
+    "rpe": 10
+   }
+  ],
+  "updatedAt": 1798297965013
  }
 ]
