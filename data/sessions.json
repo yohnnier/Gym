@@ -6404,8 +6404,22 @@
     "weight": 155,
     "reps": 14,
     "rpe": 10
+   },
+   {
+    "exerciseId": "elevaciones-laterales",
+    "set": 1,
+    "weight": 10,
+    "reps": 16,
+    "rpe": 10
+   },
+   {
+    "exerciseId": "elevaciones-laterales",
+    "set": 2,
+    "weight": 10,
+    "reps": 18,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1798384366945
+  "updatedAt": 1798384818782
  }
 ]
