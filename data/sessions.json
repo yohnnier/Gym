@@ -6474,8 +6474,15 @@
     "weight": 58,
     "reps": 14,
     "rpe": 10
+   },
+   {
+    "exerciseId": "face-pull",
+    "set": 3,
+    "weight": 58,
+    "reps": 17,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1798386588056
+  "updatedAt": 1798386715557
  }
 ]
