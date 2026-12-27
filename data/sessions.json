@@ -6431,9 +6431,16 @@
     "set": 1,
     "weight": 75,
     "reps": 14,
-    "rpe": null
+    "rpe": 10
+   },
+   {
+    "exerciseId": "aperturas-peck-deck",
+    "set": 2,
+    "weight": 75,
+    "reps": 13,
+    "rpe": 10
    }
   ],
-  "updatedAt": 1798385169700
+  "updatedAt": 1798386325288
  }
 ]
